@@ -4,8 +4,8 @@ for (let i = 0; i<=15; i++) {
   console.log(holidays[i]);
 }
 
-let num = -1;
-while (num <= 14){
-  num++
+let num = 0;
+while (num <= 15){
   console.log(holidays[num]);
+  num++;
 }
